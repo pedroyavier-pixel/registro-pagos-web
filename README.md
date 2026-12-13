@@ -1,15 +1,11 @@
 # Registro de Pagos — interfaz web
 
-Interfaz estática de Registro de Pagos, alojada con GitHub Pages.
+Interfaz estática publicada en GitHub Pages. No contiene los nombres, contactos ni pagos de las participantes.
 
-Los datos de participantes y pagos no están en este repositorio. El acceso requiere autenticación y autorización en Supabase, con Row Level Security. La clave publicable incluida en JavaScript identifica la API; no concede permisos administrativos.
+El acceso se realiza mediante un enlace privado, sin usuario ni contraseña. La clave del enlace no está incluida en el código: el servidor la valida antes de permitir consultar o modificar datos. La dirección pública por sí sola no da acceso.
 
-El proyecto fuente, documentación de mantenimiento y pruebas permanecen en el repositorio privado registro-pagos. Este repositorio contiene únicamente la interfaz compilada, sus recursos y el manifiesto PWA.
+Quien reciba el enlace privado podrá ver y modificar el registro. No publicarlo en este repositorio ni en incidencias.
 
-## iPhone
+El proyecto fuente, las migraciones, documentación de mantenimiento y pruebas permanecen en el repositorio privado registro-pagos. Este repositorio contiene únicamente la interfaz compilada y sus recursos públicos.
 
-Abre el sitio en Safari y usa Compartir → Añadir a pantalla de inicio. Inicia sesión con la cuenta autorizada. Requiere internet para consultar y guardar pagos.
-
-## Actualizaciones
-
-Desde el proyecto privado ejecuta npm ci y npm run build. Publica solamente el contenido de dist en este repositorio. Conserva .nojekyll. Nunca incluyas .env.local, claves administrativas, respaldos o listados de participantes.
+Para actualizar, publicar solo dist del proyecto privado y conservar .nojekyll. No incluir .env.local, claves administrativas, el enlace privado, respaldos ni listados de participantes.

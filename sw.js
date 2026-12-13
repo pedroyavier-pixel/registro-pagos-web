@@ -1,5 +1,5 @@
 // Cache only public app assets. Never cache API responses or personal records.
-const CACHE='registro-pages-shell-v2';
+const CACHE='registro-pages-shell-v3';
 const BASE=self.registration.scope;
 const asset=path=>new URL(path,BASE).href;
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll([BASE,asset('icon-192.png'),asset('icon-512.png')]))));
